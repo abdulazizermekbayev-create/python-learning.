@@ -1,2 +1,2 @@
-# python-learning.
-Python loyihalarini oʻrganish 
+#httml css java script coding.
+
